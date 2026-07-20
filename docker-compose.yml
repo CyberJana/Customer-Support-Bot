@@ -1,0 +1,72 @@
+version: "3.9"
+
+services:
+  # ─── FastAPI Backend ──────────────────────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: ai-support-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=sqlite:///./data/support_bot.db
+      - CHROMA_PERSIST_DIR=/app/data/chroma_db
+      - UPLOAD_DIR=/app/uploads
+      - LOG_FILE=/app/logs/app.log
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+      - ./logs:/app/logs
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    networks:
+      - ai-support-net
+
+  # ─── Streamlit Frontend ───────────────────────────────────────────────────
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: ai-support-frontend
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      - API_URL=http://backend:8000
+    command: ["streamlit", "run", "app.py",
+              "--server.port=8501",
+              "--server.address=0.0.0.0",
+              "--server.headless=true",
+              "--server.enableCORS=false",
+              "--server.enableXsrfProtection=false"]
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+      - ./logs:/app/logs
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - ai-support-net
+
+networks:
+  ai-support-net:
+    driver: bridge
+
+volumes:
+  app-data:
+  app-uploads:
+  app-logs:

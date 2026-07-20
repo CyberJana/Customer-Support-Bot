@@ -1,0 +1,58 @@
+# Ignore Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+*.env.local
+
+# Data directories (volume-mounted in Docker)
+data/
+uploads/
+logs/
+*.db
+*.sqlite
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# ChromaDB
+chroma_db/
+
+# Streamlit
+.streamlit/
+
+# Distribution
+*.tar.gz
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Screenshots placeholder
+static/screenshots/

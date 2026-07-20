@@ -1,0 +1,110 @@
+ACME CORP — COMPANY OVERVIEW & PRODUCT GUIDE
+============================================
+
+ABOUT ACME CORP
+---------------
+ACME Corp is a leading provider of innovative technology solutions founded in 2010.
+We serve over 50,000 customers across 30 countries and are committed to delivering
+exceptional products and world-class customer support.
+
+Mission: Empower businesses with cutting-edge technology that drives growth.
+Vision: A world where technology solves real-world problems seamlessly.
+
+Contact Information:
+  Email:   support@acmecorp.example.com
+  Phone:   1-800-ACME-123  (Mon–Fri, 9 AM–6 PM EST)
+  Chat:    Available 24/7 via this AI assistant
+  Address: 123 Innovation Drive, San Francisco, CA 94107
+
+
+PRODUCT CATALOGUE
+-----------------
+
+1. ACME Cloud Suite (Enterprise)
+   - Comprehensive cloud management platform
+   - Pricing: $299/month per team (up to 25 users)
+   - Features: Auto-scaling, 99.99% uptime SLA, dedicated support
+   - Free trial: 30 days, no credit card required
+
+2. ACME Analytics Pro
+   - Real-time business intelligence and reporting
+   - Pricing: $99/month per workspace
+   - Features: 200+ integrations, custom dashboards, AI insights
+   - Free plan: Available with 5 reports/month
+
+3. ACME DevTools
+   - CI/CD pipeline automation for development teams
+   - Pricing: $49/month per developer seat
+   - Features: Git integration, automated testing, one-click deployment
+   - Student discount: 60% off with valid .edu email
+
+4. ACME SecureVault
+   - Enterprise-grade password and secrets management
+   - Pricing: $8/user/month (minimum 10 users)
+   - Features: End-to-end encryption, SSO/SAML, audit logs, MFA
+
+
+SYSTEM REQUIREMENTS
+-------------------
+Minimum:
+  - Operating System: Windows 10, macOS 12, or Ubuntu 20.04
+  - RAM: 8 GB
+  - Disk: 20 GB free space
+  - Internet: 10 Mbps stable connection
+
+Recommended:
+  - RAM: 16 GB
+  - Disk: 50 GB SSD
+  - Internet: 50 Mbps
+
+Browser Support:
+  - Chrome 110+, Firefox 110+, Safari 16+, Edge 110+
+  - Mobile: iOS 16+, Android 12+
+
+
+GETTING STARTED
+---------------
+1. Sign up at https://app.acmecorp.example.com
+2. Verify your email address
+3. Complete the onboarding wizard (takes about 5 minutes)
+4. Invite your team members
+5. Connect your first integration
+
+Onboarding resources:
+  - Video tutorials: https://learn.acmecorp.example.com
+  - Documentation: https://docs.acmecorp.example.com
+  - Community forum: https://community.acmecorp.example.com
+
+
+INTEGRATIONS
+------------
+We support 200+ integrations including:
+  - Communication: Slack, Microsoft Teams, Discord, Email
+  - CRM: Salesforce, HubSpot, Pipedrive, Zoho
+  - Storage: AWS S3, Google Drive, Dropbox, OneDrive
+  - Databases: PostgreSQL, MySQL, MongoDB, Redis
+  - Development: GitHub, GitLab, Bitbucket, Jira
+  - Analytics: Google Analytics, Mixpanel, Amplitude
+
+
+SECURITY & COMPLIANCE
+---------------------
+ACME Corp is certified for:
+  - SOC 2 Type II
+  - ISO 27001
+  - GDPR compliant
+  - HIPAA compliant (Healthcare plan)
+  - PCI DSS Level 1
+
+Data Residency:
+  - US: AWS us-east-1, us-west-2
+  - EU: AWS eu-west-1, eu-central-1
+  - APAC: AWS ap-southeast-1
+
+
+PERFORMANCE & UPTIME
+--------------------
+- API response time SLA: < 200ms (p95)
+- Uptime SLA: 99.9% (Standard), 99.99% (Enterprise)
+- Status page: https://status.acmecorp.example.com
+- Incident notifications: Subscribe at status page

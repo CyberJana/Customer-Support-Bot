@@ -1,0 +1,136 @@
+ACME CORP — POLICIES & PROCEDURES
+==================================
+
+RETURNS & REFUNDS POLICY
+-------------------------
+Last updated: January 2024
+
+30-Day Money-Back Guarantee:
+  We offer a full refund within 30 days of purchase for all subscription plans.
+  No questions asked. Simply contact support@acmecorp.example.com with your
+  order number and reason for refund.
+
+Conditions for refund:
+  - Request must be made within 30 calendar days of initial purchase
+  - For annual plans, refunds are pro-rated after 30 days
+  - Usage data will be permanently deleted after refund processing
+  - Refunds are processed within 5-7 business days
+
+Enterprise contracts:
+  - Custom refund terms apply as specified in your contract
+  - Contact your dedicated Account Manager for details
+
+Non-refundable items:
+  - Professional services and consulting hours already delivered
+  - Custom development work already completed
+  - Third-party add-ons purchased through our marketplace
+
+
+SUBSCRIPTION & BILLING
+-----------------------
+Billing cycles:
+  - Monthly plans: Billed on the same day each month
+  - Annual plans: Billed annually, 20% discount vs monthly
+
+Payment methods accepted:
+  - Credit cards: Visa, Mastercard, American Express, Discover
+  - PayPal
+  - Bank transfer (Enterprise plans, minimum $1,000/month)
+  - Cryptocurrency: Bitcoin, Ethereum (annual plans only)
+
+Upgrades:
+  - Immediate effect; billed pro-rated for the remainder of the billing period
+
+Downgrades:
+  - Take effect at the next billing cycle
+  - Excess data is preserved for 90 days after downgrade
+
+Failed payments:
+  - 3 automatic retry attempts over 7 days
+  - Account suspended after 3 failures; data preserved for 30 days
+  - Contact billing@acmecorp.example.com for payment issues
+
+
+DATA PRIVACY POLICY
+-------------------
+What we collect:
+  - Account information (name, email, company)
+  - Usage data (features used, session duration)
+  - Technical data (IP address, browser type, operating system)
+
+What we do NOT collect:
+  - Personal files or documents stored in your workspace
+  - Keystrokes, screenshots, or personal browsing activity
+  - Data from third-party integrations without explicit permission
+
+Data retention:
+  - Active accounts: Indefinitely
+  - Cancelled accounts: 90 days after cancellation
+  - Audit logs: 1 year (Enterprise: 7 years)
+
+Your rights (GDPR):
+  - Right to access, correct, or delete your data
+  - Right to data portability (export in JSON/CSV format)
+  - Right to object to processing
+  - Submit requests: privacy@acmecorp.example.com
+
+Data Processing Agreement (DPA) available on request.
+
+
+SUPPORT POLICY
+--------------
+Support tiers:
+
+  Community (Free plan):
+    - Access to documentation and community forum
+    - Response time: Best effort (up to 5 business days)
+
+  Standard (Paid plans):
+    - Email support
+    - Response time: 24 business hours
+    - Access to live chat during business hours (9 AM-6 PM EST)
+
+  Priority (Pro plans):
+    - Email + phone support
+    - Response time: 4 business hours
+    - Dedicated customer success manager
+
+  Enterprise:
+    - 24/7 phone and email support
+    - Response time: 1 hour for critical issues
+    - Dedicated technical account manager
+    - Quarterly business reviews
+    - Custom SLA available
+
+
+ACCEPTABLE USE POLICY
+---------------------
+Prohibited activities:
+  - Storing or transmitting malware, viruses, or harmful code
+  - Using our services for spam, phishing, or fraud
+  - Attempting to reverse-engineer or bypass security measures
+  - Sublicensing or reselling services without written consent
+  - Storing illegal content
+
+Violations may result in:
+  - Warning and notification
+  - Immediate account suspension
+  - Permanent termination without refund
+
+Report violations: abuse@acmecorp.example.com
+
+
+SERVICE LEVEL AGREEMENT (SLA)
+------------------------------
+Standard SLA:
+  - Availability: 99.9% monthly uptime
+  - Scheduled maintenance: Sundays 2-6 AM EST
+
+Enterprise SLA:
+  - Availability: 99.99% monthly uptime
+  - Priority incident response
+
+SLA credit schedule (Standard):
+  - 99.0-99.9% uptime: 10% credit
+  - 95.0-99.0% uptime: 25% credit
+  - < 95.0% uptime: 50% credit
